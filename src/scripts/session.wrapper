@@ -26,7 +26,7 @@ Config ()
 
 	if [ -e /etc/locale.gen ]
 	then
-		for _LOCALE in ${_LOCALE} ${_LOCALES}
+		for _LOCALE in ${_LOCALE}
 		do
 			_CHARSET="$(echo ${_LOCALE} | awk -F. '{ print $2 }')"
 
