@@ -1,8 +1,12 @@
-gxde-lang-selector (2.0.1) UNRELEASED; urgency=medium
+gxde-lang-selector (2.0.2) UNRELEASED; urgency=medium
 
+  [ CharOfString ]
   * 改为独立服务，在显示管理器前启动，去除对LightDM的依赖
 
- -- CharOfString <root@charofstring.cc>  Fri, 25 Sep 2026 04:20:11 -0500
+  [ gfdgd_xi ]
+  * fix(wrapper): drop undefined _LOCALES variable
+
+ -- gfdgd_xi <3025613752@qq.com>  Sat, 26 Dec 2026 12:25:53 +0800
 
 gxde-lang-selector (2.0.0) UNRELEASED; urgency=medium
 
